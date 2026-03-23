@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+data/*
+!data/atlas_config.json
+site/*
+ollama.lock
+*.log

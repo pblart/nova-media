@@ -1,0 +1,17 @@
+{
+  "ollama_model": "mistral:7b",
+  "fetch_timeout": 240,
+  "edition_timeout": 600,
+  "max_articles_feed": 8,
+  "live_window_hours": 20,
+  "post_hours": [
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21
+  ]
+}
